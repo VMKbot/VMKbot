@@ -1,0 +1,5 @@
+# Локальные настройки Obsidian, которые не нужно синхронизировать через git
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
